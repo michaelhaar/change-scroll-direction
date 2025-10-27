@@ -9,9 +9,8 @@ export const scriptForTahoe = `
   tell application "System Events"
   tell process "System Settings"
       click menu item "Trackpad" of menu "View" of menu bar 1
-      delay 0.25
-      click radio button "Scroll & Zoom" of tab group 1 of group 1 of group 2 of splitter group 1 of group 1 of window 1
-      click checkbox "Natural scrolling" of group 1 of scroll area 1 of group 1 of group 2 of splitter group 1 of group 1 of window 1
+      click radio button 2 of tab group 1 of group 1 of group 3 of splitter group 1 of group 1 of window 1
+      click checkbox "Natural scrolling" of group 1 of scroll area 1 of group 1 of group 3 of splitter group 1 of group 1 of window 1
       tell application "System Settings" to quit
   end tell
   end tell
